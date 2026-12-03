@@ -39,6 +39,12 @@ American Oral Histories of the Gulf South* turned oral-history archives into a l
   languages {% cite TangBennett_2019_BootstrappingForcedAlignment_ICPhS %}, and diagnosing and evaluating alignment
   errors in code-mixed Hindi–English speech
   {% cite Pandey_Gogoi_Tang_FA_CodeMixed_CSWorkshop2020 PandeyGogoiTang_2026_ForcedAlign_Interspeech %}.
+- **Persian discourse classification:** Sorahi, S., Tang, K., & Kazemian, R. (2026). The impact of synthetic data
+  augmentation on discourse-pragmatic function classification. Under review. [arXiv:2609.03652](https://arxiv.org/abs/2609.03652)
+
+### NLP for the public interest
+
+A computational linguistic analysis of the lyrics of the German band Frei.Wild {% cite schneeberger-tang-2026-right %}.
 
 ### Health communication
 

@@ -3,7 +3,7 @@ layout: page
 title: "Predictability and the mental lexicon"
 description: "How word predictability shapes duration, pitch and intensity across languages, and what that says about lexical storage."
 img: assets/img/publication_preview/TangShaw_2021_ProsodyLeaks_Cognition.jpg
-importance: 4
+importance: 5
 category: current themes
 related_publications: true
 permalink: /projects/probabilistic_reduction/
@@ -19,11 +19,16 @@ morphologically rich minority language, Kaqchikel Mayan, at both the word and mo
 {% cite Tang_Bennett_Kaq_Predictability_JASA_2018 %}. Recent work models reduction with information theory and Naive
 Discriminative Learning {% cite SteinTang2024_Interspeech SteinTang2025_InformationTheory_Interspeech %}.
 
-### Word duration as a cue to word identity
+### Phonetic cues to word identity and function
 
-_With Xiaomeng Zhu, Megan Niu and Jason Shaw._ Does a word's duration directly cue its identity? This preprint asks the question using Mandarin homophones.
+Can phonetic detail tell apart words, or uses of a word, that sound the same? With Xiaomeng Zhu, Megan Niu and Jason
+Shaw, we ask whether a word's duration directly cues its identity in Mandarin homophones; with Soleiman Ghaderi and
+Moloud Asakereh, we relate prosody to the pragmatic functions of Persian *hālā* 'now'.
 
-Zhu, X., Niu, M., Shaw, J., & Tang, K. (2026). Direct cueing of word identity through word duration: evidence from Mandarin homophones. Under review. [arXiv:2610.30682](https://arxiv.org/abs/2610.30682)
+- Zhu, X., Niu, M., Shaw, J., & Tang, K. (2026). Direct cueing of word identity through word duration: evidence from
+  Mandarin homophones. Under review. [arXiv:2610.30682](https://arxiv.org/abs/2610.30682)
+- Ghaderi, S., Asakereh, M., & Tang, K. (2026). Correlation between prosody and pragmatics: a case study of the
+  discourse marker *hālā* 'now' in Persian. Under review. [arXiv:2607.28359](https://arxiv.org/abs/2607.28359)
 
 ### Predictability and duration in Kaqchikel
 

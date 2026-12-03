@@ -35,6 +35,7 @@ Current themes include:
 
 - **Speech as a biomarker:** neural-network measures of articulation for Parkinson's disease, stuttering and intoxication ([more](/projects/speech_biomarkers/))
 - **Fair language technology:** dialect bias in ASR and NLP (African American English, Newcastle English) and tools for under-resourced languages such as Tajik and Mayan ([more](/projects/fair_language_tech/))
+- **Second-language speech:** acquisition of lenition, lexical stress and rhythm, and accent in neural speech models ([more](/projects/second_language_speech/))
 - **Humans vs. machines in morphology:** do transformers generalise irregular patterns like speakers do? ([more](/projects/computational_morphology/))
 - **Predictability and the mental lexicon:** probabilistic reduction across languages ([more](/projects/probabilistic_reduction/))
 
