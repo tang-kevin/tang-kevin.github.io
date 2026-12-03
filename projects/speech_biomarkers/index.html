@@ -1,0 +1,367 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Speech as a biomarker | Kevin Tang </title> <meta name="author" content="Kevin Tang"> <meta name="description" content="Neural and acoustic measures of speech for Parkinson's disease, stuttering and other clinical conditions."> <meta name="keywords" content="Kevin Tang, linguistics, computational linguistics, phonetics, phonology, speech technology, speech biomarkers, HHU Düsseldorf, SLaM Lab"> <meta property="og:site_name" content="Kevin Tang"> <meta property="og:type" content="website"> <meta property="og:title" content="Kevin Tang | Speech as a biomarker"> <meta property="og:url" content="https://www.kevintang.org/projects/speech_biomarkers/"> <meta property="og:description" content="Neural and acoustic measures of speech for Parkinson's disease, stuttering and other clinical conditions."> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Speech as a biomarker"> <meta name="twitter:description" content="Neural and acoustic measures of speech for Parkinson's disease, stuttering and other clinical conditions."> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Kevin Tang"
+        },
+        "url": "https://www.kevintang.org/projects/speech_biomarkers/",
+        "@type": "WebSite",
+        "description": "Neural and acoustic measures of speech for Parkinson's disease, stuttering and other clinical conditions.",
+        "headline": "Speech as a biomarker",
+        
+        "sameAs": [null,"https://orcid.org/0000-0001-7382-9344","https://www.researchgate.net/profile/Kevin_Tang/","https://github.com/tang-kevin","https://www.linkedin.com/in/kevintangcantab","https://sigmoid.social/@kevintang","https://twitter.com/tang_kevin"],
+        
+        "name": "Kevin Tang",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%97%A3%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://www.kevintang.org/projects/speech_biomarkers/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Kevin Tang </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/code/">code &amp; data </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/lab/">lab </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Speech as a biomarker</h1> <p class="post-description">Neural and acoustic measures of speech for Parkinson's disease, stuttering and other clinical conditions.</p> </header> <article> <p>Speech is produced by a finely coordinated motor system, so small changes in how consonants are articulated can carry information about neurological, cognitive and developmental conditions. With colleagues in speech-language pathology, engineering and neurology, I develop measures that make these changes quantifiable.</p> <p><strong>Phonological-feature posteriors as a measure of lenition.</strong> Instead of hand-picked acoustic cues, we train neural networks on phonological features and use their posterior probabilities as a gradient measure of consonant weakening <a class="citation" href="#Tang2023_JASA_sonority_phonet">(Tang et al., 2023; Tang et al., 2024)</a>. The same measure separates typical speech from Parkinson’s disease and atypical parkinsonism <a class="citation" href="#WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics">(Wayland et al., 2024; Wayland et al., 2025)</a> and tracks gradient effects of alcohol on speech <a class="citation" href="#Waylandetal_GradientAlcoholPhonet_ICPhS_2023">(Wayland et al., 2023)</a>.</p> <p><strong>Smart electropalatography (SELMA).</strong> An NSF-funded collaboration ($750k, Award #2037266) that built a smart pseudo-palate for linguistic and medical applications, now a US patent <a class="citation" href="#Tangetal_smartpseudo_patent_2025_USPatentAwarded">(Yoon et al., 2025)</a>.</p> <p><strong>Fluency and stuttering.</strong> As part of the <a href="http://www.fistproject.org/" rel="external nofollow noopener" target="_blank">Fluency in School Team</a> project we build automatic recognisers for stuttered speech <a class="citation" href="#BarrettTangHowell_Frontiers_ComparisonStutters_2024">(Barrett et al., 2024; Barrett &amp; Tang, 2026)</a>.</p> <p>I co-edited a Frontiers research topic on <em>Linguistic biomarkers of neurological, cognitive, and psychiatric disorders</em> <a class="citation" href="#WaylandChenTangFrontiersEbook2024">(Wayland et al., 2024)</a>.</p> </article> <h2>References</h2> <div class="publications"> <h2 class="bibliography">2026</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Routledge</abbr> <figure> <picture> <img src="/assets/img/publication_preview/BarrettTang_2026_Intelligent_HandbookStuttering.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="BarrettTang_2026_Intelligent_HandbookStuttering.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="BarrettTang_2026_Intelligent_HandbookStuttering" class="col-sm-8"> <div class="title">Towards Intelligent Machine Learning Models of Stuttered Speech</div> <div class="author"> Liam Barrett and <em>Kevin Tang</em> </div> <div class="periodical"> <em>In The Routledge International Handbook of Stuttering</em>, 2026 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.4324/9781003413851" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@incollection</span><span class="p">{</span><span class="nl">BarrettTang_2026_Intelligent_HandbookStuttering</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Barrett, Liam and Tang, Kevin}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Towards Intelligent Machine Learning Models of Stuttered Speech}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{{The Routledge International Handbook of Stuttering}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">editor</span> <span class="p">=</span> <span class="s">{Howell, Peter and Gattie, Max}</span><span class="p">,</span>
+  <span class="na">edition</span> <span class="p">=</span> <span class="s">{1}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{Routledge}</span><span class="p">,</span>
+  <span class="na">chapter</span> <span class="p">=</span> <span class="s">{17}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{413--432}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.4324/9781003413851}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Abingdon, UK}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2025</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Brain Sci.</abbr> <figure> <picture> <img src="/assets/img/publication_preview/WaylandMeyerTang_2025_SpeechMarkerPD_BrainSciences.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="WaylandMeyerTang_2025_SpeechMarkerPD_BrainSciences.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="WaylandMeyerTang_2025_SpeechMarkerPD_BrainSciences" class="col-sm-8"> <div class="title">Speech Markers of Parkinson’s Disease: Phonological Features and Acoustic Measures</div> <div class="author"> Ratree Wayland, Rachel Meyer, and <em>Kevin Tang</em> </div> <div class="periodical"> <em>Brain Sciences</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> <a href="https://doi.org/10.3390/brainsci15111162" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/WaylandMeyerTang_2025_SpeechMarkerPD_BrainSciences.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> <a href="https://osf.io/cvuhw/files" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="abstract hidden"> <p>Background/Objectives: Parkinson’s disease (PD) affects both articulatory and phonatory subsystems, leading to characteristic speech changes known as hypokinetic dysarthria. However, few studies have jointly analyzed these subsystems within the same participants using interpretable deep-learning-based measures. Methods: Speech data from the PC-GITA corpus, including 50 Colombian Spanish speakers with PD and 50 age- and sex-matched healthy controls were analyzed. We combined phonological feature posteriors—probabilistic indices of articulatory constriction derived from the Phonet deep neural network—with harmonics-to-noise ratio (HNR) as a laryngeal measure. Linear mixed-effects models tested how these measures related to disease severity (UPDRS, UPDRS-speech, and Hoehn and Yahr), age, and sex. Results: PD participants showed significantly higher [continuant] posteriors, especially for dental stops, reflecting increased spirantization and articulatory weakening. In contrast, [sonorant] posteriors did not differ from controls, indicating reduced oral constriction without a shift toward more open, approximant-like articulations. HNR was predicted by vowel height and sex but did not distinguish PD from controls, likely reflecting ON-medication recordings. Conclusions: These findings demonstrate that deep-learning-derived articulatory features can capture early, subphonemic weakening in PD speech—particularly for coronal consonants—while single-parameter laryngeal indices such as HNR are less sensitive under medicated conditions. By linking spectral energy patterns to interpretable phonological categories, this approach provides a transparent framework for detecting subtle articulatory deficits and developing feature-level biomarkers of PD progression.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">WaylandMeyerTang_2025_SpeechMarkerPD_BrainSciences</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wayland, Ratree and Meyer, Rachel and Tang, Kevin}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Speech Markers of {P}arkinson's Disease: Phonological Features and Acoustic Measures}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Brain Sciences}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{15}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{11}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.3390/brainsci15111162}</span><span class="p">,</span>
+  <span class="na">article-number</span> <span class="p">=</span> <span class="s">{1162}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Patent</abbr> </div> <div id="Tangetal_smartpseudo_patent_2025_USPatentAwarded" class="col-sm-8"> <div class="title">Smart pseudo-palate for linguistic and biomedical applications</div> <div class="author"> Yong Kyu Yoon, Ratree Wayland, Lori J Altmann, Saeyeong Jeon, Sunghyun Hwang, and <em>Kevin Tang</em> </div> <div class="periodical"> U.S. Patent No. 12,290,378 , 2025 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@patent</span><span class="p">{</span><span class="nl">Tangetal_smartpseudo_patent_2025_USPatentAwarded</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Yoon, Yong Kyu and Wayland, Ratree and Altmann, Lori J and Jeon, Saeyeong and Hwang, Sunghyun and Tang, Kevin}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Smart pseudo-palate for linguistic and biomedical applications}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{U.S. Patent No. 12,290,378}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12290378}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2024</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">JASA</abbr> <figure> <picture> <img src="/assets/img/publication_preview/TangWaylandWangVellozziSengupta_2024_consistency_JASA.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="TangWaylandWangVellozziSengupta_2024_consistency_JASA.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="Tang2024_JASA" class="col-sm-8"> <div class="title">Evaluating the consistency of lenition measures: Neural networks’ posterior probability, intensity velocity, and duration</div> <div class="author"> <em>Kevin Tang</em>, Ratree Wayland, Fenqi Wang, Sophia Vellozzi, and Rahul Sengupta </div> <div class="periodical"> <em>The Journal of the Acoustical Society of America</em>, Aug 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> <a href="https://doi.org/10.1121/10.0028299" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/TangWaylandWangVellozziSengupta_2024_consistency_JASA.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> <a href="https://doi.org/10.17605/OSF.IO/384B5" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="abstract hidden"> <p>Predictions of gradient degree of lenition of voiceless and voiced stops in a corpus of Argentine Spanish are evaluated using three acoustic measures (minimum and maximum intensity velocity and duration) and two recurrent neural network (Phonet) measures (posterior probabilities of sonorant and continuant phonological features). While mixed and inconsistent predictions were obtained across the acoustic metrics, sonorant and continuant probability values were consistently in the direction predicted by known factors of a stop’s lenition with respect to its voicing, place of articulation, and surrounding contexts. The results suggest the effectiveness of Phonet as an additional or alternative method of lenition measurement. Furthermore, this study has enhanced the accessibility of Phonet by releasing the trained Spanish Phonet model used in this study and a pipeline with step-by-step instructions for training and inferencing new models.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Tang2024_JASA</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tang, Kevin and Wayland, Ratree and Wang, Fenqi and Vellozzi, Sophia and Sengupta, Rahul}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{Evaluating the consistency of lenition measures: Neural networks' posterior probability, intensity velocity, and duration}}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{The Journal of the Acoustical Society of America}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{156}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{2}</span><span class="p">,</span>
+  <span class="na">month</span> <span class="p">=</span> <span class="nv">aug</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1367-1379}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1121/10.0028299}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">BioMedInf.</abbr> <figure> <picture> <img src="/assets/img/publication_preview/WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics" class="col-sm-8"> <div class="title">Quantifying Lenition as a Diagnostic Marker for Parkinson’s Disease and Atypical Parkinsonism</div> <div class="author"> Ratree Wayland, Rachel Meyer, Ruhi Reddy, <em>Kevin Tang</em>, and Karen W. Hegland </div> <div class="periodical"> <em>BioMedInformatics</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> <a href="https://doi.org/10.3390/biomedinformatics4040123" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> </div> <div class="abstract hidden"> <p>Objective: This study aimed to evaluate lenition, a phonological process involving consonant weakening, as a diagnostic marker for differentiating Parkinson’s Disease (PD) from Atypical Parkinsonism (APD). Early diagnosis is critical for optimizing treatment outcomes, and lenition patterns in stop consonants may provide valuable insights into the distinct motor speech impairments associated with these conditions. Methods: Using Phonet, a machine learning model trained to detect phonological features, we analyzed the posterior probabilities of continuant and sonorant features from the speech of 142 participants (108 PD, 34 APD). Lenition was quantified based on deviations from expected values, and linear mixed-effects models were applied to compare phonological patterns between the two groups. Results: PD patients exhibited more stable articulatory patterns, particularly in preserving the contrast between voiced and voiceless stops. In contrast, APD patients showed greater lenition, particularly in voiceless stops, coupled with increased articulatory variability, reflecting a more generalized motor deficit. Conclusions: Lenition patterns, especially in voiceless stops, may serve as non-invasive markers for distinguishing PD from APD. These findings suggest potential applications in early diagnosis and tracking disease progression. Future research should expand the analysis to include a broader range of phonological features and contexts to improve diagnostic accuracy.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">WaylandMeyerReddyTangHegland_2024_LenitionPDAPD_BioMedInformatics</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wayland, Ratree and Meyer, Rachel and Reddy, Ruhi and Tang, Kevin and Hegland, Karen W.}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Quantifying Lenition as a Diagnostic Marker for {P}arkinson's {D}isease and {A}typical {P}arkinsonism}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{BioMedInformatics}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{4}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{4}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{2287--2305}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.3390/biomedinformatics4040123}</span><span class="p">,</span>
+  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://www.mdpi.com/2673-7426/4/4/123}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Front. Psychol.</abbr> <figure> <picture> <img src="/assets/img/publication_preview/BarrettTangHowell_2024_ComparePerformanceARS.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="BarrettTangHowell_2024_ComparePerformanceARS.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="BarrettTangHowell_Frontiers_ComparisonStutters_2024" class="col-sm-8"> <div class="title">Comparison of performance of automatic recognizers for stutters in speech trained with event or interval markers</div> <div class="author"> Liam Barrett, <em>Kevin Tang</em>, and Peter Howell </div> <div class="periodical"> <em>Frontiers in Psychology</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> <a href="https://doi.org/10.3389/fpsyg.2024.1155285" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/BarrettTangHowell_2024_ComparePerformanceARS.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> <a href="https://www.doi.org/10.17605/OSF.IO/29K7Q" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="abstract hidden"> <p><sec><title>Introduction</title> <p>Automatic recognition of stutters (ARS) from speech recordings can facilitate objective assessment and intervention for people who stutter. However, the performance of ARS systems may depend on how the speech data are segmented and labelled for training and testing. This study compared two segmentation methods: event-based, which delimits speech segments by their fluency status, and interval-based, which uses fixed-length segments regardless of fluency.</p></sec><sec><title>Methods</title> <p>Machine learning models were trained and evaluated on interval-based and event-based stuttered speech corpora. The models used acoustic and linguistic features extracted from the speech signal and the transcriptions generated by a state-of-the-art automatic speech recognition system.</p></sec><sec><title>Results</title> <p>The results showed that event-based segmentation led to better ARS performance than interval-based segmentation, as measured by the area under the curve (AUC) of the receiver operating characteristic. The results suggest differences in the quality and quantity of the data because of segmentation method. The inclusion of linguistic features improved the detection of whole-word repetitions, but not other types of stutters.</p></sec><sec><title>Discussion</title> <p>The findings suggest that event-based segmentation is more suitable for ARS than interval-based segmentation, as it preserves the exact boundaries and types of stutters. The linguistic features provide useful information for separating supra-lexical disfluencies from fluent speech but may not capture the acoustic characteristics of stutters. Future work should explore more robust and diverse features, as well as larger and more representative datasets, for developing effective ARS systems.</p></sec></p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">BarrettTangHowell_Frontiers_ComparisonStutters_2024</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Barrett, Liam and Tang, Kevin and Howell, Peter}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Comparison of performance of automatic recognizers for stutters in speech trained with event or interval markers}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{Frontiers in Psychology}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{15}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.3389/fpsyg.2024.1155285}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Book</abbr> <figure> <picture> <img src="/assets/img/publication_preview/WaylandChenTangFrontiersEbook2024.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="WaylandChenTangFrontiersEbook2024.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="WaylandChenTangFrontiersEbook2024" class="col-sm-8"> <div class="title">Linguistic biomarkers of neurological, cognitive, and psychiatric disorders: Verification, analytical validation, clinical validation, and machine learning</div> <div class="author"> Ratree Wayland, Si Chen, and <em>Kevin Tang</em> </div> <div class="periodical"> Edited volume (eds.), Frontiers Media SA , 2024 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.3389/978-2-8325-5297-1" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/WaylandChenTangFrontiersEbook2024.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@book</span><span class="p">{</span><span class="nl">WaylandChenTangFrontiersEbook2024</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wayland, Ratree and Chen, Si and Tang, Kevin}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Linguistic biomarkers of neurological, cognitive, and psychiatric disorders: Verification, analytical validation, clinical validation, and machine learning}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">editor</span> <span class="p">=</span> <span class="s">{Wayland, Ratree and Chen, Si and Tang, Kevin}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{Frontiers Media SA}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.3389/978-2-8325-5297-1}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Lausanne}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2023</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">JASA</abbr> <figure> <picture> <img src="/assets/img/publication_preview/Tangetal_2023_Sonority_JASA.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Tangetal_2023_Sonority_JASA.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="Tang2023_JASA_sonority_phonet" class="col-sm-8"> <div class="title">From sonority hierarchy to posterior probability as a measure of lenition: The case of Spanish stops</div> <div class="author"> <em>Kevin Tang</em>, Ratree Wayland, Fenqi Wang, Sophia Vellozzi, Rahul Sengupta, and Lori Altmann </div> <div class="periodical"> <em>The Journal of the Acoustical Society of America</em>, 2023 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1121/10.0017247" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/Tangetal_2023_Sonority_JASA.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Tang2023_JASA_sonority_phonet</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Tang, Kevin and Wayland, Ratree and Wang, Fenqi and Vellozzi, Sophia and Sengupta, Rahul and Altmann, Lori}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{From sonority hierarchy to posterior probability as a measure of lenition: The case of {S}panish stops}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{The Journal of the Acoustical Society of America}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{153}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{2}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1191-1203}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1121/10.0017247}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">ICPhS</abbr> <figure> <picture> <img src="/assets/img/publication_preview/WaylandTangVellozziWangSengupta_2023_ICPhS.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="WaylandTangVellozziWangSengupta_2023_ICPhS.jpg" data-zoomable loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div id="Waylandetal_GradientAlcoholPhonet_ICPhS_2023" class="col-sm-8"> <div class="title">Measuring Gradient Effects of Alcohol on Speech with Neural Networks’ Posterior Probability of Phonological Features</div> <div class="author"> Ratree Wayland, <em>Kevin Tang</em>, Fenqi Wang, Sophia Vellozzi, and Rahul Sengupta </div> <div class="periodical"> <em>In Proceedings of the 20th International Congress of Phonetic Sciences, Prague 2023</em>, 2023 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.kevintang.org/Files/publications/WaylandTangVellozziWangSengupta_2023_ICPhS.pdf" class="btn btn-sm z-depth-0" role="button">PDF</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@incollection</span><span class="p">{</span><span class="nl">Waylandetal_GradientAlcoholPhonet_ICPhS_2023</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Wayland, Ratree and Tang, Kevin and Wang, Fenqi and Vellozzi, Sophia and Sengupta, Rahul}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Measuring Gradient Effects of Alcohol on Speech with Neural Networks' Posterior Probability of Phonological Features}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the {20th International Congress of Phonetic Sciences, Prague 2023}}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2023}</span><span class="p">,</span>
+  <span class="na">editor</span> <span class="p">=</span> <span class="s">{Skarnitzl, Radek and Vol\'{\i}n, Jan}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{Guarant International}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{863--867}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Kevin Tang. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 03, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "research",
+          description: "Current research themes of my group, the SLaM Lab, followed by earlier projects. Each page lists the related publications.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Journal articles, conference proceedings, book chapters and other outputs, newest first. Wherever possible, data and analysis scripts are shared via the Code button. For the complete record including talks and posters, see my CV.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-code-amp-data",
+          title: "code &amp; data",
+          description: "Corpora, toolkits and code released by me and the SLaM Lab. Paper-specific data and analysis scripts are linked from each entry on the publications page.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/code/";
+          },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses I teach and have taught. Current course pages for my research group are on the SLaM Lab website.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the full CV (PDF), which includes talks, posters, grants, advising and service.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-lab",
+          title: "lab",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/lab/";
+          },
+        },{id: "news-elected-a-fellow-of-the-young-academy-of-europe",
+          title: 'Elected a Fellow of the Young Academy of Europe.',
+          description: "",
+          section: "News",},{id: "news-two-papers-in-findings-of-naacl-2025-tabletop-role-playing-recordings-as-a-diarization-challenge-with-lian-remme-and-llms-as-grammatical-feature-taggers-for-african-american-english",
+          title: 'Two papers in Findings of NAACL 2025: tabletop role-playing recordings as a diarization...',
+          description: "",
+          section: "News",},{id: "news-us-patent-no-12-290-378-smart-pseudo-palate-for-linguistic-and-biomedical-applications-granted-to-the-selma-team",
+          title: 'US Patent No. 12,290,378, Smart pseudo-palate for linguistic and biomedical applications, granted to...',
+          description: "",
+          section: "News",},{id: "news-talk-at-pint-of-science-düsseldorf-a-slip-twixt-the-pint-and-the-tongue-the-link-between-alcohol-and-speech",
+          title: 'Talk at Pint of Science Düsseldorf: A slip ‘twixt the pint and the...',
+          description: "",
+          section: "News",},{id: "news-modelling-irregular-spanish-morphology-with-transformers-with-akhilesh-kakolu-ramarao-and-dinah-baer-henney-in-findings-of-acl-2025",
+          title: 'Modelling irregular Spanish morphology with transformers, with Akhilesh Kakolu Ramarao and Dinah Baer-Henney,...',
+          description: "",
+          section: "News",},{id: "news-three-papers-at-interspeech-2025-asr-of-african-american-english-asr-bias-in-newcastle-english-and-modelling-probabilistic-reduction-with-information-theory-and-naive-discriminative-learning",
+          title: 'Three papers at Interspeech 2025: ASR of African American English, ASR bias in...',
+          description: "",
+          section: "News",},{id: "news-parstranslit-versatile-tajik-farsi-transliteration-with-rayyan-merchant-appears-in-findings-of-eacl-2026-code",
+          title: 'ParsTranslit, versatile Tajik–Farsi transliteration with Rayyan Merchant, appears in Findings of EACL 2026....',
+          description: "",
+          section: "News",},{id: "news-at-cmcl-2026-palma-character-aware-transformers-learn-an-irregular-morphological-pattern-yet-none-generalise-like-humans-with-akhilesh-kakolu-ramarao-and-dinah-baer-henney-code",
+          title: 'At CMCL 2026 (Palma): character-aware transformers learn an irregular morphological pattern, yet none...',
+          description: "",
+          section: "News",},{id: "news-new-article-in-speech-communication-with-dana-serditova-a-sociolinguistic-analysis-of-asr-bias-in-newcastle-english-materials-on-osf",
+          title: 'New article in Speech Communication with Dana Serditova: a sociolinguistic analysis of ASR...',
+          description: "",
+          section: "News",},{id: "news-two-papers-at-interspeech-2026-layer-wise-probing-of-wav2vec-2-0-and-whisper-for-consonant-cluster-reduction-in-african-american-english-with-hamid-mojarad-long-track-and-forced-alignment-of-hindi-english-code-mixed-speech-with-ayushi-pandey-and-pamir-gogoi",
+          title: 'Two papers at Interspeech 2026: layer-wise probing of wav2vec 2.0 and Whisper for...',
+          description: "",
+          section: "News",},{id: "projects-phonotactics-with-awt-rules",
+          title: 'Phonotactics with [awt] rules',
+          description: "Do English speakers know the unnatural restriction that only coronals follow /aw/? With John Harris and Nicholas Neasom.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/awT/";
+            },},{id: "projects-learning-morphology-humans-vs-machines",
+          title: 'Learning morphology: humans vs. machines',
+          description: "Do transformers and discriminative learners generalise irregular morphology the way speakers do?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/computational_morphology/";
+            },},{id: "projects-fair-speech-technology",
+          title: 'Fair speech technology',
+          description: "Measuring and reducing dialect bias in automatic speech recognition and NLP, especially for African American English.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fair_speech_tech/";
+            },},{id: "projects-functional-load-and-geminate-contrasts",
+          title: 'Functional load and geminate contrasts',
+          description: "A meta-study of Cypriot Greek, Italian and Hindi. With John Harris.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fl_geminates/";
+            },},{id: "projects-genetics-and-languages",
+          title: 'Genetics and languages',
+          description: "A regulatory element in the DCDC2 gene and phoneme inventories across 43 populations. With the Gruen lab, Yale.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/genetics_languages/";
+            },},{id: "projects-lenition-as-modulation-reduction-in-ibibio",
+          title: 'Lenition as modulation reduction in Ibibio',
+          description: "A unified model of lenition based on speech as a modulated carrier signal. With John Harris and Eno-Abasi Urua.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ibibio/";
+            },},{id: "projects-predictability-and-duration-in-kaqchikel",
+          title: 'Predictability and duration in Kaqchikel',
+          description: "Contextual predictability shortens words and morphemes in a morphologically complex language. With Ryan Bennett.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/kaqchikel_duration/";
+            },},{id: "projects-lexical-effects-on-speech-perception-in-kaqchikel",
+          title: 'Lexical effects on speech perception in Kaqchikel',
+          description: "Acoustic and lexical factors in the perception of plain vs. glottalized stops in a Mayan language. With Ryan Bennett.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/kaqchikel_perception/";
+            },},{id: "projects-laryngeal-co-occurrence-restrictions-in-kaqchikel",
+          title: 'Laryngeal co-occurrence restrictions in Kaqchikel',
+          description: "Testing whether root co-occurrence restrictions on ejectives are grounded in acoustic similarity. With Ryan Bennett.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/kaqchikel_phonotactics/";
+            },},{id: "projects-expectation-and-lexical-retrieval-in-misperception",
+          title: 'Expectation and lexical retrieval in misperception',
+          description: "Do listeners replace words with more frequent ones when they mishear? Naturalistic vs. experimental data. With Andrew Nevins.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/lexical_misretrieval_frequency/";
+            },},{id: "projects-language-technology-for-under-resourced-languages",
+          title: 'Language technology for under-resourced languages',
+          description: "Transliteration, forced alignment and corpora for Tajik/Persian, Mayan languages and code-mixed speech.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/low_resource_language_tech/";
+            },},{id: "projects-speech-misperception",
+          title: 'Speech misperception',
+          description: "What naturally occurring mishearings (&#39;slips of the ear&#39;) reveal about speech perception and lexical access.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/misperception/";
+            },},{id: "projects-the-rise-and-fall-of-the-l-shaped-morphome",
+          title: 'The rise and fall of the L-shaped morphome',
+          description: "Experimental and diachronic evidence that a Romance stem pattern is under-learned. With Andrew Nevins and Cilene Rodrigues.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/morphome/";
+            },},{id: "projects-predictability-and-the-mental-lexicon",
+          title: 'Predictability and the mental lexicon',
+          description: "How word predictability shapes duration, pitch and intensity across languages, and what that says about lexical storage.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/probabilistic_reduction/";
+            },},{id: "projects-naturalistic-speech-misperception-phd",
+          title: 'Naturalistic speech misperception (PhD)',
+          description: "A corpus of ~5,000 slips of the ear and what they reveal about perception. Supervised by Andrew Nevins.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/slips_of_the_ear/";
+            },},{id: "projects-sound-symbolism-revisited",
+          title: 'Sound symbolism revisited',
+          description: "Using topic models over a 400-million-word subtitle corpus to measure how far sound predicts meaning. With Paweł Mandera and Emmanuel Keuleers.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/sound_symbolism/";
+            },},{id: "projects-speech-as-a-biomarker",
+          title: 'Speech as a biomarker',
+          description: "Neural and acoustic measures of speech for Parkinson&#39;s disease, stuttering and other clinical conditions.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/speech_biomarkers/";
+            },},{id: "projects-ocp-effects-in-turkish-partial-reduplication",
+          title: 'OCP effects in Turkish partial reduplication',
+          description: "Locality and feature specificity in emphatic reduplication (bem-beyaz &#39;very white&#39;). With Faruk Akkuş.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/turkish_redup/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6B%65%76%69%6E.%74%61%6E%67@%68%68%75.%64%65", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/Files/CV/Tang_Kevin_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0001-7382-9344", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Kevin_Tang/", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/tang-kevin", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/kevintangcantab", "_blank");
+        },
+      },{
+        id: 'social-mastodon',
+        title: 'Mastodon',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://sigmoid.social/@kevintang", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/tang_kevin", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
