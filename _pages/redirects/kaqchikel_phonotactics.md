@@ -1,8 +1,8 @@
 ---
 layout: default
 permalink: /projects/kaqchikel_phonotactics/Phonetic_Realism_Kaqchikel_Phonotactics.html
-redirect: /projects/kaqchikel_phonotactics/
+redirect: /projects/phonetics_phonology/
 sitemap: false
 ---
 
-This page has moved to <a href="/projects/kaqchikel_phonotactics/">/projects/kaqchikel_phonotactics/</a>.
+This page has moved to <a href="/projects/phonetics_phonology/">/projects/phonetics_phonology/</a>.

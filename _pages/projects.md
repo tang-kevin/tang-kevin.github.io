@@ -5,7 +5,7 @@ permalink: /projects/
 description: Current research themes of my group, followed by earlier projects.
 nav: true
 nav_order: 1
-display_categories: ["current themes", "speech misperception", "predictability and the mental lexicon", "productivity in phonology and morphology", "phonetics and phonology", "other projects"]
+display_categories: ["current themes", "earlier projects"]
 horizontal: false
 ---
 

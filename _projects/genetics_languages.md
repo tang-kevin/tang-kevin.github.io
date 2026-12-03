@@ -2,8 +2,8 @@
 layout: page
 title: "Genetics and languages"
 description: "A regulatory element in the DCDC2 gene and phoneme inventories across 43 populations. With the Gruen lab, Yale."
-importance: 17
-category: other projects
+importance: 9
+category: earlier projects
 permalink: /projects/genetics_languages/
 img: assets/img/projects/genetics_languages.jpg
 related_publications: true
