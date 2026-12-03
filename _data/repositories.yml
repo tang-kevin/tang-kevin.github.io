@@ -1,0 +1,14 @@
+github_users:
+  - hhuslamlab
+
+repo_description_lines_max: 2
+
+github_repos:
+  - merchantrayyan/ParsTranslit
+  - hhuslamlab/modeling_spanish_acl
+  - hhuslamlab/feature_informed_transformer_cmcl2026
+  - hhuslamlab/sigmorphon2023
+  - ansost/ModelingProbabilisticReduction
+  - LiRem101/playing-with-voices
+  - wilermine/CoLing-LREC-HabitualBe
+  - HarrisonSantiago/Habitual_be_classifier
