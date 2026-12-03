@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Phonetic grounding of phonological patterns"
-description: "Laryngeal co-occurrence restrictions in Kaqchikel and lenition as modulation reduction in Ibibio."
+description: "Glottalized stops and affricates in Eastern Mayan, laryngeal co-occurrence restrictions in Kaqchikel, and lenition as modulation reduction in Ibibio."
 img: assets/img/projects/phonetics_phonology.png
 importance: 8
 category: earlier projects
@@ -9,7 +9,13 @@ related_publications: true
 permalink: /projects/phonetics_phonology/
 ---
 
-Is phonological structure grounded in phonetics? Two studies test how closely sound patterns follow their acoustics.
+Is phonological structure grounded in phonetics? These studies test how closely sound patterns follow their acoustics.
+
+### Glottalized stops and affricates in Eastern Mayan languages
+
+_With Ryan Bennett and Fenqi Wang._
+
+Bennett, R., Tang, K., & Wang, F. (2026). Glottalized stops and affricates in Eastern Mayan languages. To appear in B. Sands, D. Demolin, M. Percival & A.-M. Fehn (eds.), _Non-pulmonic consonants_. Equinox. [preprint](https://doi.org/10.31234/osf.io/4ksvx_v2)
 
 ### Laryngeal co-occurrence restrictions in Kaqchikel
 

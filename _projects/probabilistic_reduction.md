@@ -19,6 +19,12 @@ morphologically rich minority language, Kaqchikel Mayan, at both the word and mo
 {% cite Tang_Bennett_Kaq_Predictability_JASA_2018 %}. Recent work models reduction with information theory and Naive
 Discriminative Learning {% cite SteinTang2024_Interspeech SteinTang2025_InformationTheory_Interspeech %}.
 
+### Word duration as a cue to word identity
+
+_With Xiaomeng Zhu, Megan Niu and Jason Shaw._ Does a word's duration directly cue its identity? This preprint asks the question using Mandarin homophones.
+
+Zhu, X., Niu, M., Shaw, J., & Tang, K. (2026). Direct cueing of word identity through word duration: evidence from Mandarin homophones. Under review. [arXiv:2610.30682](https://arxiv.org/abs/2610.30682)
+
 ### Predictability and duration in Kaqchikel
 
 _With Ryan Bennett._ Is the probabilistic reduction effect found for English also present in a language with rich morphology? In Kaqchikel,
