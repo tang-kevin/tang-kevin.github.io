@@ -2,8 +2,8 @@
 layout: page
 title: "Lenition as modulation reduction in Ibibio"
 description: "A unified model of lenition based on speech as a modulated carrier signal. With John Harris and Eno-Abasi Urua."
-importance: 17
-category: earlier projects
+importance: 16
+category: phonetics and phonology
 permalink: /projects/ibibio/
 img: assets/img/projects/ibibio.png
 related_publications: true

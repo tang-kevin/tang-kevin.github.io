@@ -2,8 +2,8 @@
 layout: page
 title: "Naturalistic speech misperception (PhD)"
 description: "A corpus of ~5,000 slips of the ear and what they reveal about perception. Supervised by Andrew Nevins."
-importance: 14
-category: earlier projects
+importance: 7
+category: speech misperception
 permalink: /projects/slips_of_the_ear/
 related_publications: true
 ---

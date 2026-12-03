@@ -2,8 +2,8 @@
 layout: page
 title: "OCP effects in Turkish partial reduplication"
 description: "Locality and feature specificity in emphatic reduplication (bem-beyaz 'very white'). With Faruk Akkuş."
-importance: 16
-category: earlier projects
+importance: 13
+category: productivity in phonology and morphology
 permalink: /projects/turkish_redup/
 img: assets/img/projects/turkish_redup.png
 related_publications: true

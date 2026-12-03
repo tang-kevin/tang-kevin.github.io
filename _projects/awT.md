@@ -2,8 +2,8 @@
 layout: page
 title: "Phonotactics with [awt] rules"
 description: "Do English speakers know the unnatural restriction that only coronals follow /aw/? With John Harris and Nicholas Neasom."
-importance: 20
-category: earlier projects
+importance: 12
+category: productivity in phonology and morphology
 permalink: /projects/awT/
 img: assets/img/projects/awT.png
 ---

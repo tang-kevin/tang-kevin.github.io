@@ -2,8 +2,8 @@
 layout: page
 title: "The rise and fall of the L-shaped morphome"
 description: "Experimental and diachronic evidence that a Romance stem pattern is under-learned. With Andrew Nevins and Cilene Rodrigues."
-importance: 15
-category: earlier projects
+importance: 14
+category: productivity in phonology and morphology
 permalink: /projects/morphome/
 img: assets/img/projects/morphome.png
 related_publications: true

@@ -2,8 +2,8 @@
 layout: page
 title: "Predictability and duration in Kaqchikel"
 description: "Contextual predictability shortens words and morphemes in a morphologically complex language. With Ryan Bennett."
-importance: 11
-category: earlier projects
+importance: 10
+category: predictability and the mental lexicon
 permalink: /projects/kaqchikel_duration/
 img: assets/img/projects/kaqchikel_duration.png
 related_publications: true

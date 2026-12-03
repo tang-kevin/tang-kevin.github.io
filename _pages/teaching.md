@@ -49,4 +49,4 @@ Nominated for the HHU teaching award (_Lehrpreis_) in 2022, 2024 and 2025. Certi
 
 ## Supervision
 
-I supervise PhD, MA and BA theses in computational linguistics, phonetics and language and health, and mentor undergraduate researchers. Recent mentee successes include the 2024 Joshua A. Fishman Award (Dr. Joshua L. Martin) and LINGUIST List Rising Stars (Anna Sophia Stein, Anh Kim Nguyen, Rayyan Merchant). Current and former members are listed on the [SLaM Lab people page](https://slam.phil.hhu.de/).
+I supervise PhD, MA/MSci, and BA/BSci theses in English linguistics, with a particular focus on computational linguistics and experimental phonetics and phonology, and mentor undergraduate researchers. Recent mentee successes include the 2024 Joshua A. Fishman Award (Dr. Joshua L. Martin) and LINGUIST List Rising Stars (Anna Sophia Stein, Anh Kim Nguyen, Rayyan Merchant). Current and former members are listed on the [SLaM Lab people page](https://slam.phil.hhu.de/).

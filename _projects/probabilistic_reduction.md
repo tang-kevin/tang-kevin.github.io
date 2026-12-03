@@ -3,8 +3,8 @@ layout: page
 title: "Predictability and the mental lexicon"
 description: "How word predictability shapes duration, pitch and intensity across languages, and what that says about lexical storage."
 img: assets/img/publication_preview/TangShaw_2021_ProsodyLeaks_Cognition.jpg
-importance: 4
-category: current themes
+importance: 9
+category: predictability and the mental lexicon
 related_publications: true
 permalink: /projects/probabilistic_reduction/
 ---

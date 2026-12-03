@@ -2,8 +2,8 @@
 layout: page
 title: "Functional load and geminate contrasts"
 description: "A meta-study of Cypriot Greek, Italian and Hindi. With John Harris."
-importance: 19
-category: earlier projects
+importance: 11
+category: predictability and the mental lexicon
 permalink: /projects/fl_geminates/
 img: assets/img/projects/fl_geminates.png
 ---

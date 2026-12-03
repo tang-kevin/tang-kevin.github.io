@@ -3,8 +3,8 @@ layout: page
 title: "Speech misperception"
 description: "What naturally occurring mishearings ('slips of the ear') reveal about speech perception and lexical access."
 img: assets/img/projects/misperception.png
-importance: 6
-category: current themes
+importance: 5
+category: speech misperception
 related_publications: true
 permalink: /projects/misperception/
 ---

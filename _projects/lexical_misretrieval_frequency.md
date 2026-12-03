@@ -2,8 +2,8 @@
 layout: page
 title: "Expectation and lexical retrieval in misperception"
 description: "Do listeners replace words with more frequent ones when they mishear? Naturalistic vs. experimental data. With Andrew Nevins."
-importance: 13
-category: earlier projects
+importance: 6
+category: speech misperception
 permalink: /projects/lexical_misretrieval_frequency/
 img: assets/img/projects/lexical_misretrieval_frequency.png
 ---

@@ -2,8 +2,8 @@
 layout: page
 title: "Laryngeal co-occurrence restrictions in Kaqchikel"
 description: "Testing whether root co-occurrence restrictions on ejectives are grounded in acoustic similarity. With Ryan Bennett."
-importance: 12
-category: earlier projects
+importance: 15
+category: phonetics and phonology
 permalink: /projects/kaqchikel_phonotactics/
 img: assets/img/projects/kaqchikel_phonotactics.png
 ---

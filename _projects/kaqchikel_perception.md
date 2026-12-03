@@ -2,8 +2,8 @@
 layout: page
 title: "Lexical effects on speech perception in Kaqchikel"
 description: "Acoustic and lexical factors in the perception of plain vs. glottalized stops in a Mayan language. With Ryan Bennett."
-importance: 10
-category: earlier projects
+importance: 8
+category: speech misperception
 permalink: /projects/kaqchikel_perception/
 img: assets/img/projects/kaqchikel_perception.png
 related_publications: true

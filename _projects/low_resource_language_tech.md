@@ -3,7 +3,7 @@ layout: page
 title: "Language technology for under-resourced languages"
 description: "Transliteration, forced alignment and corpora for Tajik/Persian, Mayan languages and code-mixed speech."
 img: assets/img/publication_preview/MerchantTang_2026_ParsTranslit_EACL.jpg
-importance: 5
+importance: 4
 category: current themes
 related_publications: true
 permalink: /projects/low_resource_language_tech/
