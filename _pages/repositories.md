@@ -37,16 +37,9 @@ Paper-specific data and analysis scripts are linked from each entry on the [publ
 
 Questions or suggestions about any of these: [kevin.tang@hhu.de](mailto:kevin.tang@hhu.de).
 
-{% if site.data.repositories.github_users %}
-
 ## SLaM Lab on GitHub
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-{% endif %}
+Code from the lab is collected at [github.com/hhuslamlab](https://github.com/hhuslamlab).
 
 {% if site.data.repositories.github_repos %}
 

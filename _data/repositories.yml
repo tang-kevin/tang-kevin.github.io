@@ -1,6 +1,3 @@
-github_users:
-  - hhuslamlab
-
 repo_description_lines_max: 2
 
 github_repos:
@@ -11,4 +8,3 @@ github_repos:
   - ansost/ModelingProbabilisticReduction
   - LiRem101/playing-with-voices
   - wilermine/CoLing-LREC-HabitualBe
-  - HarrisonSantiago/Habitual_be_classifier
