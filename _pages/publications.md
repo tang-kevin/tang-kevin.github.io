@@ -2,10 +2,13 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Journal articles, conference proceedings, book chapters and other outputs, newest first. Wherever possible, data and analysis scripts are shared via the Code button. For the complete record including talks and posters, see my <a href="/cv/">CV</a>.
+description: Journal articles, conference proceedings, book chapters and other outputs, newest first.
 nav: true
 nav_order: 2
 ---
+
+Wherever possible, data and analysis scripts are shared via the **Code** button. For the complete record, including talks and posters, see my [CV](/cv/).
+
 
 <!-- _pages/publications.md -->
 

@@ -2,10 +2,13 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Courses I teach and have taught. Current course pages for my research group are on the <a href="https://slam.phil.hhu.de/classes/">SLaM Lab website</a>.
+description: Courses I teach and have taught.
 nav: true
 nav_order: 4
 ---
+
+Current course pages for my research group are on the [SLaM Lab website](https://slam.phil.hhu.de/classes/).
+
 
 Nominated for the HHU teaching award (_Lehrpreis_) in 2022, 2024 and 2025. Certified Member of the Association for Learning Technology (CMALT); NRW Certificate of Professional Competence for Academic Teaching (basic module, 2024).
 

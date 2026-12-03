@@ -4,8 +4,11 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-description: <a href="/Files/CV/Tang_Kevin_CV.pdf"><i class="fa-solid fa-file-pdf"></i> Download the full CV (PDF)</a>, which includes talks, posters, grants, advising and service.
+description: Kevin Tang, curriculum vitae.
 ---
+
+<a href="/Files/CV/Tang_Kevin_CV.pdf"><i class="fa-solid fa-file-pdf"></i> Download the full CV (PDF)</a>, which includes talks, posters, grants, advising and service.
+
 
 ## Appointments
 

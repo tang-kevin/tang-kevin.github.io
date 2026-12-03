@@ -2,12 +2,15 @@
 layout: page
 title: research
 permalink: /projects/
-description: Current research themes of my group, the <a href="https://slam.phil.hhu.de">SLaM Lab</a>, followed by earlier projects. Each page lists the related publications.
+description: Current research themes of my group, followed by earlier projects.
 nav: true
 nav_order: 1
 display_categories: ["current themes", "earlier projects"]
 horizontal: false
 ---
+
+Current research themes of my group, the [SLaM Lab](https://slam.phil.hhu.de/), followed by earlier projects. Each page lists the related publications.
+
 
 <!-- pages/projects.md -->
 <div class="projects">

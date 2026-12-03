@@ -2,10 +2,13 @@
 layout: page
 permalink: /code/
 title: code & data
-description: Corpora, toolkits and code released by me and the SLaM Lab. Paper-specific data and analysis scripts are linked from each entry on the <a href="/publications/">publications</a> page.
+description: Corpora, toolkits and code released by me and the SLaM Lab.
 nav: true
 nav_order: 3
 ---
+
+Paper-specific data and analysis scripts are linked from each entry on the [publications](/publications/) page.
+
 
 ## Corpora and datasets
 
