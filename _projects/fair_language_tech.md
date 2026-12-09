@@ -9,6 +9,8 @@ related_publications: true
 permalink: /projects/fair_language_tech/
 ---
 
+**English focus:** dialect bias in speech recognition and NLP for African American English and Newcastle English.
+
 Speech and language technology works best for the dialects, languages and scripts it was trained on. My group studies
 where and why systems fail for under-represented speakers, and builds openly released resources to close the gap.
 

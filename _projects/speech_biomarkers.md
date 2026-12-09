@@ -9,6 +9,8 @@ related_publications: true
 permalink: /projects/speech_biomarkers/
 ---
 
+**English focus:** children's fluency and word-finding difficulties in UK schools, including children with English as an additional language.
+
 Speech is produced by a finely coordinated motor system, so small changes in how consonants are articulated can carry
 information about neurological, cognitive and developmental conditions. With colleagues in speech-language pathology,
 engineering and neurology, I develop measures that make these changes quantifiable.

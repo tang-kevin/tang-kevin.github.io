@@ -9,6 +9,8 @@ related_publications: true
 permalink: /projects/misperception/
 ---
 
+**English focus:** the naturalistic misperception corpus is built from conversational English.
+
 Mishearings in everyday life show how listeners combine the acoustic signal with expectations.
 
 ### Naturalistic speech misperception (PhD)

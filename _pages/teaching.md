@@ -14,26 +14,29 @@ Nominated for the HHU teaching award (_Lehrpreis_) in 2022, 2024 and 2025. Certi
 
 ## Heinrich Heine University Düsseldorf (2021–)
 
-**Graduate (MA)**
+### English linguistics
 
-- Vocal Alchemy: Shaping Voices with Signal Processing, with Esther Florin (Neurology) and Carter Williams (Music) · S25, S26
-- Ethics, Bias and Natural Language Processing · S24, S25, S26
-- Language and Health · W23/24, W24/25, W25/26
-- Quantitative Methods for Linguistic Data: An Introduction to Statistics using R · S22, W22/23, S24, S25
-- Colloquium (Introduction to Graduate Research) · S24, S25, W25/26
-- Phonetic and Phonological Similarity · W21/22
+- Structure of English · BA · W24/25
+- Introduction to Linguistics · BA · W21/22 – S26
+- Phonetics and Phonology · BA · W21/22, W22/23, W23/24
+- Laboratory Phonetics and Phonology · BA · W24/25, W25/26
+- Introduction to Corpus Phonetics · BA · W21/22, W22/23, S24
 
-**Undergraduate (BA)**
+### General, computational and quantitative linguistics
 
-- Python for Linguists · S25
-- Programming for Linguists · S22, W25/26
-- Computational Modelling · W22/23, W23/24, S26
-- Introduction to Corpus Phonetics · W21/22, W22/23, S24
-- Laboratory Phonetics and Phonology · W24/25, W25/26
-- Phonetics and Phonology · W21/22, W22/23, W23/24
-- Biased Language Technology in a Social World · S22
-- Structure of English · W24/25
-- Introduction to Linguistics · W21/22 – S26
+- Quantitative Methods for Linguistic Data: An Introduction to Statistics using R · MA · S22, W22/23, S24, S25
+- Ethics, Bias and Natural Language Processing · MA · S24, S25, S26
+- Biased Language Technology in a Social World · BA · S22
+- Computational Modelling · BA · W22/23, W23/24, S26
+- Programming for Linguists · BA · S22, W25/26
+- Python for Linguists · BA · S25
+- Phonetic and Phonological Similarity · MA · W21/22
+
+### Interdisciplinary
+
+- Language and Health · MA · W23/24, W24/25, W25/26
+- Vocal Alchemy: Shaping Voices with Signal Processing, with Esther Florin (Neurology) and Carter Williams (Music) · MA · S25, S26
+- Colloquium (Introduction to Graduate Research) · MA · S24, S25, W25/26
 
 ## Workshops and tutorials
 

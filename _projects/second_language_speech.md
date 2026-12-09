@@ -9,6 +9,8 @@ related_publications: true
 permalink: /projects/second_language_speech/
 ---
 
+**English focus:** perception of English lexical stress by English and Mandarin listeners, and native English speakers learning Spanish.
+
 With Ratree Wayland and colleagues, we apply the measures developed for [speech biomarkers](/projects/speech_biomarkers/)
 to second-language learning.
 

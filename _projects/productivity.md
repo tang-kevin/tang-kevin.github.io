@@ -9,6 +9,8 @@ related_publications: true
 permalink: /projects/productivity/
 ---
 
+**English focus:** speakers' knowledge of the English [awt] phonotactic restriction.
+
 Which phonological and morphological patterns do speakers actually generalise? These studies test speakers' knowledge with experiments and corpus data instead of relying on intuitions.
 
 ### Phonotactics with [awt] rules

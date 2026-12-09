@@ -29,7 +29,9 @@ latest_posts:
   enabled: false
 ---
 
-I am a computational linguist and speech scientist. My group combines **large speech corpora, behavioural experiments and machine learning** to understand how words and sounds are represented in the mind, and uses that understanding to build **fairer and clinically useful speech technology**.
+I am a computational linguist working on the sounds and words of **English and its varieties** (African American English, Newcastle English, English as a second language) and testing the same questions **across typologically diverse languages**, from Mandarin and Kaqchikel Mayan to Ibibio, Turkish and Persian. My group combines **large speech corpora, behavioural experiments and machine learning** to understand how words and sounds are represented in the mind, and uses that understanding to build **fairer and clinically useful speech technology**.
+
+**Languages I work on.** _English:_ African American English, Newcastle (Tyneside) English, British and American English, English as a second or additional language. _Other languages:_ Mandarin, Kaqchikel, Ibibio, Turkish, Persian (Farsi and Tajik), Hindi (including Hindi–English code-mixing), Spanish, Portuguese, Italian, German and Korean.
 
 Current themes include:
 
